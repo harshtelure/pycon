@@ -1,0 +1,15 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "type": "npm",
+            "script": "install",
+            "path": "${workspaceFolder}/pyconf2026_multi-stack-debug-mastery/frontend",
+            "group": "clean",
+            "command": "install",
+            "problemMatcher": [],
+            "label": "npm install frontend"
+            
+        }
+    ]
+}
